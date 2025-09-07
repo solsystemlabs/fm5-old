@@ -1,0 +1,17 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+count.txt
+.env
+.env.local
+.env.staging
+.env.production
+.nitro
+.tanstack
+.output
+.vinxi
+todos.json
+
+/generated/prisma
